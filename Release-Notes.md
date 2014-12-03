@@ -3,9 +3,10 @@ Welcome to the release notes for this App. Below you will find an overview of al
 # v0.0.5
 Version from clip names and icons.
 
-*Details*
+**Details**
+
 Shotgun version names are now retrieved from clip names.  
-Shotgun shots are retrieved from versions, if not available as locators.
+Shotgun shots are retrieved from versions, if not available as locators.  
 Shotgun Sequence and Shot default thumbnail icons are now used.  
 
 # v0.0.4
