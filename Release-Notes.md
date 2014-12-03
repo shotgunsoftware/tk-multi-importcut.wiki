@@ -1,5 +1,13 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.0.5
+Version from clip names and icons.
+
+*Details*
+Shotgun version names are now retrieved from clip names.  
+Shotgun shots are retrieved from versions, if not available as locators.
+Shotgun Sequence and Shot default thumbnail icons are now used.  
+
 # v0.0.4
 Fixed tail duration problems, first iteration on adding a note.
 
