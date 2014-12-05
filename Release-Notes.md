@@ -1,5 +1,15 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.0.7
+Reports, case insensitive matches and fixes
+
+**Details**
+* Fixed a crash when the user can't be found when importing a cut.
+* Fixed problems when trying to do case insensitive matchs for shots and versions.
+* Some minor UI fixes and improvements.
+* Changed summary report layout, following email specs.
+* Clicking on the "Email Summary" button now opens up a "mailto:" url, with a prepared body.  
+
 # v0.0.6
 Thumbnails, progress bar and UI fixes
 
