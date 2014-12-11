@@ -1,5 +1,20 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.0.9
+New settings, smart fields, new way to handle head in changes and fixes
+
+**Details**
+* Head in changes are now only affecting the head handle duration, and not offsetting everything like it used to do.
+* Added `omit_statuses` setting, allowing to specify which statuses should be implied that a Shot is omitted and should be reinstated.
+* Added `reinstate_status` setting, used when reinstating Shots.
+* Added `use_smart_fields` setting, allowing to use smart or regular cut fields on Shots. 
+* Fixed broken url in created note.
+* Fixed missing version for omitted shots, and import crashes resulting from it.
+* Fixed display order of omitted shots : they are now displayed before the shot taking their cut order.
+* Strike through style for omitted shots cut order display.
+* Cut order, head in, cut in, cut out and tail out values are now updated on shots.
+  * Earliest cut order, earliest cut in, latest cut out are used if a shot is repeated. 
+
 # v0.0.8
 Fixed lower / upper case problems with shot and version names.
 
