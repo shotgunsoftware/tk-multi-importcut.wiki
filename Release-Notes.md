@@ -1,5 +1,16 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.0.10
+New success screen, better cut diff cards and reverted trimmed / expended logic
+
+**Details**
+* There is now a "Jump to Shotgun" on the success screen, closing down the app and opening up the imported cut page in Shotgun.
+* The cut changes trimmed / expended logic is reverted and is now based on the media values rather than the handles durations, as it used to be.
+* Fixed cut changes values when the head in or tail out is changed on the shot.
+* Cut in and cut out values are now perfectly centred on the "cut" cell boundaries.
+* Made the head / cut / tail row smaller than the two other cut difference rows.
+* Made the cut difference values display slightly bigger.
+
 # v0.0.9
 New settings, smart fields, new way to handle head in changes and fixes
 
