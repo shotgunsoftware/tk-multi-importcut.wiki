@@ -4,6 +4,7 @@ Welcome to the release notes for this App. Below you will find an overview of al
 Quick bug fix.
 
 **Details**
+
 Shots which didn't have a version and were omitted in an EDL were causing import crashes.
 
 # v0.0.11
