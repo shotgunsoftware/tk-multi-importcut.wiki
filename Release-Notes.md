@@ -5,7 +5,7 @@ Quick bug fix.
 
 **Details**
 
-Shots which didn't have a version and were omitted in an EDL were causing import crashes.
+* Shots which didn't have a version and were omitted in an EDL were causing import crashes.
 
 # v0.0.11
 Cut difference cards polish
