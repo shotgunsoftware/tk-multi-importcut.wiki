@@ -1,5 +1,14 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.0
+Ability to compare cut changes to an arbitrary previous cut.
+
+**Details**
+
+* Added a cuts list page, showing previous cuts linked to the chosen sequence.
+* Added the ability to search for a particular cut name.
+* Added the ability to sort cuts by creation time, name or status.
+
 # v0.1.0
 Workaround for a Shotgun API problem
 
