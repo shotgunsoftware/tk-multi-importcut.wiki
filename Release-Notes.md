@@ -1,5 +1,15 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.3.0
+Ability to search sequences, fixes and polishes
+
+**Details**
+
+* Added the ability to search for sequences by name in the sequences view.
+* Improved next view switching by showing the page only after entities are retrieved from Shotgun.
+* Removed "flashes" when hiding / showing subsets of cards in all pages.
+* Fixed "Total" selector button weird size in cut summary view.
+
 # v0.2.1
 Follow cut order when reporting changes and fixes
 
