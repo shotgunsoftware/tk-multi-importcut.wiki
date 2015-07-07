@@ -1,5 +1,15 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.9.0
+Polish and shot name editing.
+
+*Details*
+
+* Adjusted some font sizes and labels alignment.
+* Shot name are now not editable if the cut entry is already linked to a Version.
+* Some pencil icons are shown on mouse over to highlight if a shot name is editable or not. 
+* Tooltip for cut difference cards is now only on thumbnails instead of the whole card.
+
 # v0.8.0
 UI polish and styling from external style sheet
 
