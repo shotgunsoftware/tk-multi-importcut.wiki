@@ -1,5 +1,14 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.10.0
+Repeated Shots
+
+*Details:*
+* Now repeated shots are properly handled : a single shot / version is used for all edits pointing to the same shot, cut in and out points are relative to the earliest edit.
+* Fixed renaming shots so repeated shots are correctly detected and handled.
+* Fixed new / omit / reinstated status set on the shot when multiple edits point to the same shot.
+* Moved as much styling as possible in the style sheet.
+
 # v0.9.1
 **2015-Sep-01**
 
