@@ -1,5 +1,14 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+
+# v0.11.0
+Ability to not update shots and fix for 2fa.
+
+*Details:*
+* There is a new checkbox in submit dialog, allowing to choose to update shots or not. Needed new shots are always created regardless of this checkbox value.
+* User choice to update or not shots is saved in user settings on submit and restored for next imports.
+* Fixed a problem preventing the app to be used with the new 2fa system.
+
 # v0.10.0
 Repeated Shots
 
