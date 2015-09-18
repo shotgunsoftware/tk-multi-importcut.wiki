@@ -13,6 +13,12 @@ New `timecode_frame_mapping` setting
 * If the timecode value is empty ( "" ) or "automatic", the `frame` value is used as a default head in, and the cut in timecode will be mapped to `default head in + default head in duration`.
 * If the timecode value is a timecode, the cut in value on first import will be computed with : `timecode cut in - timecode + frame`
 * The `default_head_in` value is not used anymore and will be deprecated.
+* To get absolute frame numbers computed from timecodes, use the following setting :
+```
+    timecode_frame_mapping:
+        timecode: "00:00:00:00"
+        frame: 0
+```
 
 # v0.11.0
 Ability to not update shots and fix for 2fa.
