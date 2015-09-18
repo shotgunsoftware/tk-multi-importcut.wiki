@@ -1,5 +1,18 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v0.12.0
+New `timecode_frame_mapping` setting
+
+*Details*
+* A new `timecode_frame_mapping` setting is now available, allowing to specify a timecode and a corresponding frame, e.g. :
+```
+    timecode_frame_mapping:
+        timecode: "01:00:00:00"
+        frame: 1001
+```
+* If the timecode value is empty ( "" ) or "automatic", the `frame` value is used as a default head in, and the cut in timecode will be mapped to `default head in + default head in duration`.
+* If the timecode value is a timecode, the cut in value on first import will be computed with : `timecode cut in - timecode + frame`
+* The `default_head_in` value is not used anymore and will be deprecated.
 
 # v0.11.0
 Ability to not update shots and fix for 2fa.
@@ -166,7 +179,6 @@ Second version for very early tests, all basic features should be there.
 
 # v0.0.1
 First version for very early tests
-
 
 
 
