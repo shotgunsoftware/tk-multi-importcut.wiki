@@ -3,6 +3,11 @@ Welcome to the release notes for this App. Below you will find an overview of al
 # v1.0.1
 Ability to attach a cut to different entity types.
 
+*Details*
+* These is a new `cut_link_field` setting, allowing to specify which Cut field should be used to retrieve Cuts linked to a particular entity, default sg_sequence. If the field does not exist, it will be created by the app, and will accept only Sequence. It's up to the user to add other valid entities to this field. 
+* The second screen is based on valid entity types associated with the `cut_link_field`.
+* The app tries to be smart, and automatically retrieve the right field on Shots accepting the chosen entity type.
+
 # v0.12.1
 Fixed default values for `timecode_frame_mapping`
 
@@ -191,7 +196,6 @@ Second version for very early tests, all basic features should be there.
 
 # v0.0.1
 First version for very early tests
-
 
 
 
