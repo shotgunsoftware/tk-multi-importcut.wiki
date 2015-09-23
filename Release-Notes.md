@@ -1,5 +1,8 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.1
+Ability to attach a cut to different entity types.
+
 # v0.12.1
 Fixed default values for `timecode_frame_mapping`
 
