@@ -1,5 +1,16 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v1.1.0
+Screens skipping and small fixes
+
+*Details*
+* Various screens are now skipped if it does make sense to ask the user for a selection.
+    * When importing at the project level, project selection is skipped, as only the current project can be used.
+    * When only one type of entity can be linked to Cuts (e.g. only Sequences), the entity type selection screen is skipped.
+* Fixed a bug when retrieving a Project status not set in Shotgun.
+* Changed the logic to retrieve link fields on Shots accepting the target entity type : if a sg_<entity type> field exists ( e.g. sg_reel ) and accepts the target entity type, it will be preferred to any other field accepting the target entity type. 
+* When Project is a valid target entity type, the current project thumbnail is downloaded and used as icon in the entity types selection screen for the Project card.
+
 # v1.0.2
 Display nice names for custom entities
 
