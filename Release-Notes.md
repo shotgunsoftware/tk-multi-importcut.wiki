@@ -1,5 +1,13 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v1.2.1
+Better handling of repeated shots.
+
+**Details**
+* Added repeated shots in a cut are now reported as "New in Cut", instead of "New shots" as before.
+* Fixed counts reporting and reports so new, omitted, reinstated shots are only counted once, even if there is some repeated shots.
+* Only consider a shot as omitted if all the entries for this shot are omitted. 
+
 # v1.1.1
 Entity type cards are now sorted by name
 
