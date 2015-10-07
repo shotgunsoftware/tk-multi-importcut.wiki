@@ -4,7 +4,7 @@ Welcome to the release notes for this App. Below you will find an overview of al
 Cut centric shots retrieval
 
 **Details**
-* List of shots are now retrieve from the chosen Cut and edit entries, instead of being retrieved from the entity chosen to link the new cut to.
+* List of shots are now retrieved from the chosen Cut and edit entries, instead of being retrieved from the entity chosen to link the new cut to.
 * It is now possible to use entity types which can't be linked (e.g. Phase ) to Shots.
 
 # v1.2.0
