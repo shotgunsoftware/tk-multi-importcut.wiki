@@ -1,5 +1,12 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v1.3.0
+Cut centric shots retrieval
+
+**Details**
+* List of shots are now retrieve from the chosen Cut and edit entries, instead of being retrieved from the entity chosen to link the new cut to.
+* It is now possible to use entity types which can't be linked (e.g. Phase ) to Shots.
+
 # v1.2.0
 Better handling of repeated shots.
 
