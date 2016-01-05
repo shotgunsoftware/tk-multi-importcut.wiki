@@ -1,5 +1,12 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v1.4.0.pi
+Ability to specify an EDL file and a target SG entity from the command line
+
+**Details**
+* This is a release for the Premiere integration done by the Pipeline team
+* It is now possible to run : `./tank cut_import_dev_with_args path/to/edl/file/file.edl '{"code" : "109", "id" : 30, "type" : "Sequence"}'`
+
 # v1.3.0
 Cut centric shots retrieval
 
@@ -228,7 +235,6 @@ Second version for very early tests, all basic features should be there.
 
 # v0.0.1
 First version for very early tests
-
 
 
 
