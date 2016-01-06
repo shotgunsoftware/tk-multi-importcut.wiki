@@ -1,5 +1,15 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v1.5.0.pi
+Ability to specify frame rate from the command line and fixes
+
+**Details**
+* This is a release for the Premiere integration done by the Pipeline team
+* Added a processor ready signal to get rid of race conditions
+* Added explicit frame rate argument to process 60 fps EDL
+* Allow to move to an explicit step and not have previous steps achievement scroll back the UI
+
+
 # v1.4.0.pi
 Ability to specify an EDL file and a target SG entity from the command line
 
