@@ -7,8 +7,11 @@ Fixes and improvements
 
 *Details:*
 
-Show shot values, modal settings dialog, repeated shots
-
+* The settings dialog is now modal.
+* Fixed a bug preventing cut differences UI to be shown.
+* Fixed a bug preventing correct values to be computed for repeated Shots.
+* Differences with Shot values are now displayed for "New In Cut" entries.
+* Changed "Update Shot Fields" text label to "Update Cut Fields on Shots" in import dialog.
 
 # v1.7.1
 **2016-Jun-02**
@@ -300,7 +303,6 @@ Second version for very early tests, all basic features should be there.
 
 # v0.0.1
 First version for very early tests
-
 
 
 
