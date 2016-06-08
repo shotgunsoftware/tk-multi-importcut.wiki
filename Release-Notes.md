@@ -7,8 +7,9 @@ Version Link Top Priority for Shot Matching and EDLs with no notes
 
 *Details:*
 
-Version Link Top Priority for Shot Matching and EDLs with no notes
-
+* If a Version is retrieved for an edit, and this Version is linked to a Shot, this Shot is used, even if a Shot name is extracted from a locator, a comment, etc... 
+* EDLs with no notes at all are now accepted.
+* Some minor UI polish
 
 # v1.7.2
 **2016-Jun-06**
@@ -313,7 +314,6 @@ Second version for very early tests, all basic features should be there.
 
 # v0.0.1
 First version for very early tests
-
 
 
 
