@@ -7,8 +7,9 @@ Fixes for Shot names editing
 
 *Details:*
 
-Fixes for Shot names editing
-
+* Shot names are not editable if the entry is linked to a Version, either through its CutItem or edit entry.
+* When editing shot names, linked Version is correctly updated, which wasn't the case before.
+* Added a "Shot name is not editable" tooltip when the shot name is not editable.
 
 # v1.8.0
 **2016-Jun-08**
@@ -324,7 +325,6 @@ Second version for very early tests, all basic features should be there.
 
 # v0.0.1
 First version for very early tests
-
 
 
 
