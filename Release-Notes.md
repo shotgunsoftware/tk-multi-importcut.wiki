@@ -7,7 +7,8 @@ Fix for Version name
 
 *Details:*
 
-Fix for Version name
+* Fixed a regression introduced in v1.8 preventing Version names retrieved from EDL edits to be displayed.
+* Fix for long Version names causing cut summary cards to be misaligned.
 
 
 # v1.8.1
