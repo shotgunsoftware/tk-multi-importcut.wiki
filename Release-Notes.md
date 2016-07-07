@@ -3,12 +3,26 @@ Welcome to the release notes for this App. Below you will find an overview of al
 # v2.0.0
 **2016-Jul-07**
 
-action packed release
+Bug fixes, better smart fields handling, improved UI when launched from RV, and other improvements.
 
 *Details:*
 
-action packed release
-
+* Omitted Shots are not included in the "Total" summary anymore.
+* Cut Revision Number is now incremented Per-Link and Per-Cut. Before it was incremented Per-Link, regardless of the Cut name.
+* Fixed a race condition when computing summary totals for heavy EDLs.
+* Fixed a bug when computing new values if "Head In" was not set on an Omitted Shot.
+* Fixed multiple bugs when modifying the Shot name of an edit entry in the summary view, leading to rogue entries being added to the summary.
+* Fixed a bug making "New" Shots incorrectly appear as "New in Cut".
+* When using smart fields, Shot Smart Head Duration is now correctly set.
+* When not using smart fields, Shot Working Duration is now correctly updated.
+* Fixed a bug for Cuts with an empty status preventing the Cut selection screen to be displayed.
+* Fixed a crash if no Logs/Shotgun folder was available on the file system.
+* "View in Shotgun" now redirects the user to Media Center pages.
+* "Archived" Projects are now filtered out in selection screens.
+* Improved styling when the app is launched from RV.
+* Some minor UI styling updates.
+* Fixed some widget misalignments when trying to display long descriptions.
+* The app now requires the tk-framework-qtwidgets framework.
 
 # v1.8.2
 **2016-Jun-15**
@@ -346,7 +360,6 @@ Second version for very early tests, all basic features should be there.
 
 # v0.0.1
 First version for very early tests
-
 
 
 
