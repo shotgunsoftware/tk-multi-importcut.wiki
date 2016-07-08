@@ -3,11 +3,12 @@ Welcome to the release notes for this App. Below you will find an overview of al
 # v2.0.1
 **2016-Jul-08**
 
-minor upd
+Submit dialog UI and minor updates
 
 *Details:*
 
-minor updates
+* Restored styling for the submit dialog UI to what it used to be.
+* Minor code polish.
 
 
 # v2.0.0
