@@ -3,12 +3,12 @@ Welcome to the release notes for this App. Below you will find an overview of al
 # v2.1.2
 **2016-Jul-11**
 
-blah
+No required app restart on settings changes
 
 *Details:*
 
-blah
-
+* A restart is not required anymore when changing settings.
+* Only a few settings now require reloading data if really needed.
 
 # v2.1.1
 **2016-Jul-11**
