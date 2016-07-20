@@ -1,5 +1,15 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v2.1.3
+**2016-Jul-20**
+
+Local variable ?sg_batch_data_update? referenced before assigment
+
+*Details:*
+
+Fixed bug with Smart Field batch update (Local variable ?sg_batch_data_update? referenced before assigment)
+
+
 # v2.1.2
 **2016-Jul-11**
 
@@ -417,6 +427,8 @@ Second version for very early tests, all basic features should be there.
 
 # v0.0.1
 First version for very early tests
+
+
 
 
 
