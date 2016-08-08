@@ -7,8 +7,11 @@ General unicode support
 
 *Details:*
 
-Unicode support
+Unicode is now generally supported across the app:
+* EDL files can contain unicode characters.
+* Shotgun Entity names or values can contain unicode characters.
 
+Please note that uploading to Shotgun files with unicode characters in their file names is not yet supported.
 
 # v2.1.5
 **2016-Jul-28**
