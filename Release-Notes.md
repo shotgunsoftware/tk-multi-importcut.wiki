@@ -7,7 +7,8 @@ UI polish and better error reporting
 
 *Details:*
 
-UI polish and better error reporting
+* Fixed search widgets in the UI which were sometimes misaligned until some text was typed.
+* Improved error messages for some EDL parsing errors, in particular, when an EDL file can't be read because of an invalid frame rate, the error message mentions that the frame rate can be changed in Import Cut settings.
 
 
 # v2.2.0
