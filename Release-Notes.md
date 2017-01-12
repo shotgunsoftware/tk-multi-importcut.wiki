@@ -3,7 +3,7 @@ Welcome to the release notes for this App. Below you will find an overview of al
 # v2.2.4
 **2017-Jan-12**
 
-support drop frame in relative and absolute offset settings.
+Support drop frame in relative and absolute offset settings. Requires new version of the Editorial framework.
 
 *Details:*
 
