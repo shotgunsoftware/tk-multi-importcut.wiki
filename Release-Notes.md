@@ -1,5 +1,10 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v2.3.0
+**2020-Sep-27**
+
+Python 3 compatibility
+
 # v2.2.6
 **2017-Oct-02**
 Special build for Harwood 3D (or shows which need a Version creation workflow).
