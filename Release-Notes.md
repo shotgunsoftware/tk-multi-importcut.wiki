@@ -1,5 +1,10 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v2.3.1
+**2020-Oct-14**
+
+Fixes an issue with file paths in Python 3.
+
 # v2.3.0
 **2020-Sep-27**
 
