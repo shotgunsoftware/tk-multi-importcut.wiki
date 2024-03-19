@@ -1,1 +1,1 @@
-For documentation please [go here](https://support.shotgunsoftware.com/hc/en-us/articles/222911368-SG-7-0-Import-your-Cut).
+For documentation please [go here](https://help.autodesk.com/view/SGSUB/ENU/?guid=SG_Editorial_ed_import_cut_html).
